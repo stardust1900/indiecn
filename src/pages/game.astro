@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BoardView from '../components/BoardView.astro';
+import { getBoard } from '../lib/data';
+
+const board = getBoard('game');
+---
+
+<BaseLayout
+  title="中国独立开发者项目列表 · 游戏版面"
+  description="游戏版面：收录独立开发者制作的游戏，以及围绕游戏的攻略、工具与资料站，构建时自动拉取并解析 GitHub 仓库数据。"
+  active="game"
+  boards={board.boardList}
+>
+  <BoardView board={board} />
+</BaseLayout>

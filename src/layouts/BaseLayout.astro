@@ -1,0 +1,120 @@
+---
+import '../styles/global.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import type { BoardKey, BoardMeta } from '../lib/types';
+
+interface Props {
+  title: string;
+  description: string;
+  active: BoardKey;
+  boards: BoardMeta[];
+}
+
+const { title, description, active, boards } = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>{title}</title>
+    {/* 主题防闪：首屏绘制前同步设置，避免亮/暗闪烁 */}
+    <script is:inline>
+      (function () {
+        try {
+          var t = localStorage.getItem('theme');
+          if (!t) {
+            t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+          }
+          document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop__aurora">
+        <span class="backdrop__blob backdrop__blob--1"></span>
+        <span class="backdrop__blob backdrop__blob--2"></span>
+        <span class="backdrop__blob backdrop__blob--3"></span>
+        <span class="backdrop__blob backdrop__blob--4"></span>
+      </div>
+      <div class="backdrop__grid"></div>
+      <div class="backdrop__noise"></div>
+    </div>
+
+    <SiteHeader active={active} boards={boards} />
+
+    <main class="container">
+      <slot />
+    </main>
+
+    <button class="to-top" id="to-top" aria-label="回到顶部" title="回到顶部">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+
+    <script>
+      const header = document.querySelector('.site-header');
+      const progress = document.querySelector('.site-header__progress');
+      function onScroll() {
+        const y = window.scrollY;
+        if (header) header.classList.toggle('is-scrolled', y > 10);
+        if (progress) {
+          const h = document.documentElement.scrollHeight - window.innerHeight;
+          progress.style.setProperty('--scroll', h > 0 ? String(y / h) : '0');
+        }
+        const toTop = document.getElementById('to-top');
+        if (toTop) toTop.classList.toggle('is-visible', y > 600);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      const tbtn = document.getElementById('theme-toggle');
+      if (tbtn) {
+        tbtn.addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+          document.documentElement.setAttribute('data-theme', cur);
+          try {
+            localStorage.setItem('theme', cur);
+          } catch (e) {}
+        });
+      }
+
+      const toTop = document.getElementById('to-top');
+      if (toTop) toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+      window.addEventListener('keydown', (e) => {
+        if (e.key === '/' && !(document.activeElement instanceof HTMLInputElement) && !(document.activeElement instanceof HTMLTextAreaElement) && !(document.activeElement as HTMLElement)?.isContentEditable) {
+          const s = document.getElementById('search');
+          if (s) {
+            e.preventDefault();
+            s.focus();
+          }
+        }
+      });
+
+      // 统计数字入场滚动
+      document.querySelectorAll<HTMLElement>('[data-count]').forEach((el) => {
+        const target = Number(el.dataset.count) || 0;
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          el.textContent = target.toLocaleString();
+          return;
+        }
+        const dur = 1100;
+        const start = performance.now();
+        const tick = (now: number) => {
+          const p = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * eased).toLocaleString();
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+      });
+    </script>
+  </body>
+</html>

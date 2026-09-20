@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BoardView from '../components/BoardView.astro';
+import { getBoard } from '../lib/data';
+
+const board = getBoard('archive');
+---
+
+<BaseLayout
+  title="中国独立开发者项目列表 · 2018~2023 存档"
+  description="2018 ~ 2023 年归档项目：因 GitHub README 渲染限制单独存档的早期独立开发者作品，构建时自动拉取并解析。"
+  active="archive"
+  boards={board.boardList}
+>
+  <BoardView board={board} />
+</BaseLayout>

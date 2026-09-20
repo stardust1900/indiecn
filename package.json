@@ -1,0 +1,23 @@
+{
+  "name": "chinese-indie-directory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "中国独立开发者项目列表 · Astro 静态站点（构建时拉取 1c7/chinese-independent-developer 数据）",
+  "scripts": {
+    "fetch": "node scripts/fetch-data.mjs",
+    "fetch:force": "node scripts/fetch-data.mjs --force",
+    "fetch:offline": "node scripts/fetch-data.mjs --offline",
+    "predev": "npm run fetch -- --soft",
+    "dev": "astro dev",
+    "prebuild": "npm run fetch",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.17.1"
+  }
+}

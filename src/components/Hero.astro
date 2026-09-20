@@ -1,0 +1,39 @@
+---
+import type { Board } from '../lib/types';
+
+interface Props {
+  board: Board;
+}
+
+const { board } = Astro.props;
+const updated = board.latestDate ? board.latestDate.replace(/-/g, ' / ') : '—';
+---
+
+<section class="hero">
+  <span class="hero__badge">
+    <span class="hero__dot"></span>
+    数据来自
+    <a href={board.sourceUrl} target="_blank" rel="noopener noreferrer">1c7/chinese-independent-developer</a>
+  </span>
+
+  <h1 class="hero__title">{board.title}</h1>
+  <p class="hero__subtitle">{board.subtitle}</p>
+  <p class="hero__note">
+    构建时自动拉取 GitHub 仓库并解析，收录中国独立开发者的网站 / App / 桌面端 / 游戏项目。浏览、搜索、筛选你感兴趣的作品。
+  </p>
+
+  <div class="stats">
+    <div class="stat">
+      <span class="stat__value" data-count={board.total}>0</span>
+      <span class="stat__label">收录项目</span>
+    </div>
+    <div class="stat">
+      <span class="stat__value" data-count={board.authors}>0</span>
+      <span class="stat__label">独立开发者</span>
+    </div>
+    <div class="stat">
+      <span class="stat__value">{updated}</span>
+      <span class="stat__label">最近更新</span>
+    </div>
+  </div>
+</section>

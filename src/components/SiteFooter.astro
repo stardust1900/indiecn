@@ -1,0 +1,25 @@
+---
+import { REPO_URL } from '../lib/sources.mjs';
+import type { Board } from '../lib/types';
+
+interface Props {
+  board: Board;
+}
+
+const { board } = Astro.props;
+const now = new Date().toISOString().slice(0, 16).replace('T', ' ');
+---
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <div>
+      本站点为 <a href={REPO_URL} target="_blank" rel="noopener noreferrer">1c7/chinese-independent-developer</a>
+      的只读镜像展示，项目数据版权归原作者所有。
+    </div>
+    <div class="site-footer__links">
+      <a href={board.sourceUrl} target="_blank" rel="noopener noreferrer">原始数据 · {board.tab}</a>
+      <a href={REPO_URL} target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+      <span>本地构建于 {now}</span>
+    </div>
+  </div>
+</footer>

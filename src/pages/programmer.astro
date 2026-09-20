@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BoardView from '../components/BoardView.astro';
+import { getBoard } from '../lib/data';
+
+const board = getBoard('programmer');
+---
+
+<BaseLayout
+  title="中国独立开发者项目列表 · 程序员版面"
+  description="程序员版面：面向会写代码的开发者，收录开源项目、CLI 工具、库与脚手架，构建时自动拉取并解析 GitHub 仓库数据。"
+  active="programmer"
+  boards={board.boardList}
+>
+  <BoardView board={board} />
+</BaseLayout>

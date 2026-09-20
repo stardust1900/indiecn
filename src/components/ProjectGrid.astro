@@ -1,0 +1,125 @@
+---
+import type { Board } from '../lib/types';
+import ProjectCard from './ProjectCard.astro';
+
+interface Props {
+  board: Board;
+}
+
+const { board } = Astro.props;
+const PAGE = 48;
+---
+
+<div class="grid" id="grid">
+  {board.projects.map((p, i) => (
+    <ProjectCard project={p} index={i + 1} hidden={i + 1 > PAGE} />
+  ))}
+</div>
+
+<div class="empty" id="empty" hidden>
+  <div class="empty__emoji">🛰️</div>
+  <p class="empty__title">没有找到匹配的项目</p>
+  <p class="empty__desc">换个关键词，或清空搜索与筛选条件试试。</p>
+</div>
+
+<div class="grid-actions">
+  <button class="btn btn--primary" id="load-more" type="button">加载更多</button>
+  <span class="grid-actions__hint" id="load-more-hint"></span>
+</div>
+
+<script>
+  const grid = document.getElementById('grid');
+  if (grid) {
+    const cards = Array.from(grid.querySelectorAll<HTMLElement>('.card'));
+    const search = document.getElementById('search') as HTMLInputElement | null;
+    const clearBtn = document.getElementById('search-clear');
+    const pills = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-status]'));
+    const sortSel = document.getElementById('sort') as HTMLSelectElement | null;
+    const countEl = document.getElementById('result-count');
+    const emptyEl = document.getElementById('empty');
+    const moreBtn = document.getElementById('load-more');
+    const hintEl = document.getElementById('load-more-hint');
+    const PAGE = 48;
+
+    const meta = cards.map((el) => ({
+      el,
+      status: el.dataset.status || '',
+      date: el.dataset.date || '',
+      sortName: el.dataset.name || '',
+      text: ((el.dataset.name || '') + ' ' + (el.dataset.author || '') + ' ' + (el.dataset.desc || '')).toLowerCase(),
+    }));
+
+    let visible = PAGE;
+    let filtered = meta.slice();
+    let query = '';
+    let status = 'all';
+    let sort = sortSel ? sortSel.value : 'new';
+
+    function apply() {
+      const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      filtered = meta.filter((m) => {
+        if (status !== 'all' && m.status !== status) return false;
+        if (terms.length && !terms.every((t) => m.text.includes(t))) return false;
+        return true;
+      });
+      if (sort === 'new') filtered.sort((a, b) => b.date.localeCompare(a.date));
+      else if (sort === 'old') filtered.sort((a, b) => a.date.localeCompare(b.date));
+      else filtered.sort((a, b) => a.sortName.localeCompare(b.sortName, 'zh'));
+      visible = Math.min(PAGE, filtered.length);
+      render();
+    }
+
+    function render() {
+      meta.forEach((m) => {
+        m.el.hidden = true;
+        m.el.style.order = '';
+      });
+      filtered.forEach((m, i) => {
+        m.el.style.order = String(i);
+        m.el.hidden = i >= visible;
+      });
+      if (countEl) countEl.textContent = String(filtered.length);
+      if (emptyEl) emptyEl.hidden = filtered.length !== 0;
+      if (moreBtn) moreBtn.hidden = visible >= filtered.length;
+      if (hintEl) hintEl.textContent = filtered.length > visible ? `已显示 ${visible} / ${filtered.length} 个` : '';
+    }
+
+    let timer: number | undefined;
+    if (search) {
+      search.addEventListener('input', () => {
+        query = search.value;
+        if (clearBtn) clearBtn.classList.toggle('is-visible', query.length > 0);
+        clearTimeout(timer);
+        timer = window.setTimeout(apply, 120);
+      });
+    }
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        if (search) {
+          search.value = '';
+          query = '';
+          clearBtn.classList.remove('is-visible');
+          apply();
+          search.focus();
+        }
+      });
+    }
+    pills.forEach((p) =>
+      p.addEventListener('click', () => {
+        status = p.dataset.status || 'all';
+        pills.forEach((x) => x.classList.toggle('is-active', x === p));
+        apply();
+      }),
+    );
+    if (sortSel) sortSel.addEventListener('change', () => {
+      sort = sortSel.value;
+      apply();
+    });
+    if (moreBtn) moreBtn.addEventListener('click', () => {
+      visible = Math.min(visible + PAGE, filtered.length);
+      render();
+    });
+
+    apply();
+  }
+</script>

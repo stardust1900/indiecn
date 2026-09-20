@@ -1,0 +1,63 @@
+---
+import type { Project } from '../lib/types';
+import { STATUS_LABEL } from '../lib/parse';
+
+interface Props {
+  project: Project;
+  index: number;
+  hidden?: boolean;
+}
+
+const { project, index, hidden } = Astro.props;
+const initial = (project.author || project.name || '?').trim().charAt(0).toUpperCase();
+const authorHref = project.authorLinks[0]?.url;
+const maxChips = 4;
+---
+
+<article
+  class="card"
+  style={`--hue:${project.hue}`}
+  data-status={project.status}
+  data-date={project.date}
+  data-name={project.name}
+  data-author={project.author}
+  data-desc={project.desc}
+  hidden={hidden ? true : undefined}
+>
+  <div class="card__head">
+    <span class="card__index">{index}</span>
+    <h3 class="card__title">
+      <a href={project.url} target="_blank" rel="noopener noreferrer">
+        {project.name}<span class="card__arrow">↗</span>
+      </a>
+    </h3>
+  </div>
+
+  {project.desc && <p class="card__desc">{project.desc}</p>}
+
+  {
+    project.extraLinks.length > 0 && (
+      <div class="card__links">
+        {project.extraLinks.slice(0, maxChips).map((l) => (
+          <a class="chip" href={l.url} target="_blank" rel="noopener noreferrer">{l.label}</a>
+        ))}
+      </div>
+    )
+  }
+
+  <div class="card__foot">
+    {
+      authorHref ? (
+        <a class="card__author" href={authorHref} target="_blank" rel="noopener noreferrer" title={project.author}>
+          <span class="avatar" aria-hidden="true">{initial}</span>{project.author}
+        </a>
+      ) : (
+        <span class="card__author" title={project.author}>
+          <span class="avatar" aria-hidden="true">{initial}</span>{project.author}
+        </span>
+      )
+    }
+    <span class={`badge badge--${project.status}`}>{STATUS_LABEL[project.status]}</span>
+    {project.date && <span class="card__date">{project.date}</span>}
+  </div>
+</article>

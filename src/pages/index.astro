@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BoardView from '../components/BoardView.astro';
+import { getBoard } from '../lib/data';
+
+const board = getBoard('main');
+---
+
+<BaseLayout
+  title="中国独立开发者项目列表 · 主版面"
+  description="中国独立开发者主版面：收录打开即用的网站、App 与桌面应用，构建时自动拉取 GitHub 仓库并解析，支持搜索、状态筛选与排序。"
+  active="main"
+  boards={board.boardList}
+>
+  <BoardView board={board} />
+</BaseLayout>

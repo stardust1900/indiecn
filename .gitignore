@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.astro/
+.cache/
+
+# 兜底快照需要入库，保证离线也能构建
+!src/data/snapshot/
+
+.DS_Store
+*.log
+.env
+.env.*

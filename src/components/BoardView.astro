@@ -1,0 +1,18 @@
+---
+import Hero from './Hero.astro';
+import Toolbar from './Toolbar.astro';
+import ProjectGrid from './ProjectGrid.astro';
+import SiteFooter from './SiteFooter.astro';
+import type { Board } from '../lib/types';
+
+interface Props {
+  board: Board;
+}
+
+const { board } = Astro.props;
+---
+
+<Hero board={board} />
+<Toolbar board={board} />
+<ProjectGrid board={board} />
+<SiteFooter board={board} />
