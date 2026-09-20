@@ -1,6 +1,7 @@
 /**
  * 数据源定义：Astro（src/lib/data.ts）与构建脚本（scripts/fetch-data.mjs）共用同一份配置。
  */
+export const PROJ_URL = 'https://github.com/stardust1900/indiecn';
 export const REPO_URL = 'https://github.com/1c7/chinese-independent-developer';
 export const REPO_BRANCH = 'master';
 export const BASE_URL = `https://raw.githubusercontent.com/1c7/chinese-independent-developer/${REPO_BRANCH}/`;
