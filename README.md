@@ -4,6 +4,8 @@
 [1c7/chinese-independent-developer](https://github.com/1c7/chinese-independent-developer)
 仓库的四个 Markdown 数据文件，解析成结构化数据后以「极光玻璃」风格展示。
 
+本项目部署在 腾讯EdgeOne上，访问地址: [https://indiecn.wangxuan.me](https://indiecn.wangxuan.me)
+
 包含四个板块：
 
 | 板块 | 路径 | 数据源 |

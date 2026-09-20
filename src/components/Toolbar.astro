@@ -31,6 +31,16 @@ for (const p of board.projects) counts[p.status] += 1;
     <button class="pill" data-status="dead" type="button">已停止<span class="pill__count">{counts.dead}</span></button>
   </div>
 
+  <div class="daterange" id="daterange" aria-label="按日期筛选">
+    <svg class="daterange__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <rect x="3" y="4" width="18" height="18" rx="2" /><path d="M16 2v4M8 2v4M3 10h18" />
+    </svg>
+    <input type="date" id="date-from" class="date-input" aria-label="起始日期（含）" />
+    <span class="daterange__sep">→</span>
+    <input type="date" id="date-to" class="date-input" aria-label="结束日期（含）" />
+    <button class="date-clear" id="date-clear" type="button" aria-label="清除日期筛选">×</button>
+  </div>
+
   <select class="select" id="sort" aria-label="排序方式">
     <option value="new">最新添加</option>
     <option value="old">最早添加</option>

@@ -35,6 +35,9 @@ const PAGE = 48;
     const clearBtn = document.getElementById('search-clear');
     const pills = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-status]'));
     const sortSel = document.getElementById('sort') as HTMLSelectElement | null;
+    const dateFromEl = document.getElementById('date-from') as HTMLInputElement | null;
+    const dateToEl = document.getElementById('date-to') as HTMLInputElement | null;
+    const dateClear = document.getElementById('date-clear');
     const countEl = document.getElementById('result-count');
     const emptyEl = document.getElementById('empty');
     const moreBtn = document.getElementById('load-more');
@@ -54,12 +57,17 @@ const PAGE = 48;
     let query = '';
     let status = 'all';
     let sort = sortSel ? sortSel.value : 'new';
+    let dateFrom = '';
+    let dateTo = '';
 
     function apply() {
       const terms = query.trim().toLowerCase().split(/\s+/).filter(Boolean);
       filtered = meta.filter((m) => {
         if (status !== 'all' && m.status !== status) return false;
         if (terms.length && !terms.every((t) => m.text.includes(t))) return false;
+        // 日期区间：m.date 为 YYYY-MM-DD 字符串，可直接比较
+        if (dateFrom && (!m.date || m.date < dateFrom)) return false;
+        if (dateTo && (!m.date || m.date > dateTo)) return false;
         return true;
       });
       if (sort === 'new') filtered.sort((a, b) => b.date.localeCompare(a.date));
@@ -113,6 +121,24 @@ const PAGE = 48;
     );
     if (sortSel) sortSel.addEventListener('change', () => {
       sort = sortSel.value;
+      apply();
+    });
+
+    function syncDate() {
+      dateFrom = dateFromEl?.value || '';
+      dateTo = dateToEl?.value || '';
+      dateClear?.classList.toggle('is-visible', !!(dateFrom || dateTo));
+    }
+    function onDateChange() {
+      syncDate();
+      apply();
+    }
+    if (dateFromEl) dateFromEl.addEventListener('change', onDateChange);
+    if (dateToEl) dateToEl.addEventListener('change', onDateChange);
+    if (dateClear) dateClear.addEventListener('click', () => {
+      if (dateFromEl) dateFromEl.value = '';
+      if (dateToEl) dateToEl.value = '';
+      syncDate();
       apply();
     });
     if (moreBtn) moreBtn.addEventListener('click', () => {

@@ -26,6 +26,7 @@
   --aurora-opacity: 0.55;
   --grid-opacity: 0.28;
   --noise-opacity: 0.035;
+  --date-icon-filter: invert(0.82);
 
   --radius-lg: 22px;
   --radius-md: 16px;
@@ -54,6 +55,7 @@
   --aurora-opacity: 0.4;
   --grid-opacity: 0.5;
   --noise-opacity: 0.02;
+  --date-icon-filter: none;
 }
 
 * {
@@ -653,6 +655,78 @@ select {
 }
 
 .toolbar__meta b { color: var(--text); }
+
+/* 日期区间筛选 */
+.daterange {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 44px;
+  padding: 0 10px 0 12px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  flex: 0 0 auto;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.daterange:focus-within {
+  border-color: rgba(109, 140, 255, 0.7);
+  box-shadow: 0 0 0 4px rgba(109, 140, 255, 0.16);
+}
+
+.daterange__icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--muted);
+}
+
+.daterange__sep {
+  color: var(--muted);
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.date-input {
+  height: 32px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 13.5px;
+  font-family: var(--font-sans);
+  color-scheme: inherit;
+  cursor: pointer;
+  padding: 0 2px;
+}
+
+.date-input::-webkit-clear-button { display: none; }
+
+.date-input::-webkit-calendar-picker-indicator {
+  filter: var(--date-icon-filter);
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.date-input::-webkit-calendar-picker-indicator:hover { opacity: 1; }
+
+.date-clear {
+  border: 0;
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 2px 4px;
+  margin-left: 2px;
+  font-size: 19px;
+  line-height: 1;
+  display: none;
+  transition: color 0.2s ease;
+}
+
+.date-clear:hover { color: var(--text); }
+.date-clear.is-visible { display: block; }
 
 /* ---------- 卡片网格 ---------- */
 .grid {
