@@ -783,6 +783,7 @@ select {
 
 .card:hover {
   transform: translateY(-4px);
+  z-index: 30;
   border-color: hsl(var(--hue) 90% 70% / 0.42);
   background: var(--surface-strong);
   box-shadow: 0 22px 44px -26px hsl(var(--hue) 90% 55% / 0.85);
@@ -855,11 +856,20 @@ select {
   font-size: 14px;
   color: var(--text-dim);
   line-height: 1.62;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  line-clamp: 3;
-  -webkit-box-orient: vertical;
+  max-height: 4.86em; /* ≈ 3 行 */
   overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s ease;
+  /* 截断处底部渐隐，提示可展开 */
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 1.2em), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 1.2em), transparent);
+}
+
+.card:hover .card__desc,
+.card:focus-within .card__desc {
+  max-height: 44rem;
+  color: var(--text);
+  -webkit-mask-image: none;
+  mask-image: none;
 }
 
 .card__desc:empty { display: none; }
