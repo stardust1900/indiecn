@@ -35,6 +35,18 @@ const { title, description, active, boards } = Astro.props;
         }
       })();
     </script>
+
+    {/* Google AdSense 自动广告（发布商账号复用参考项目） */}
+    <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3202703159392077" crossorigin="anonymous"></script>
+
+    {/* Microsoft Clarity 访客行为分析（项目 ID 复用参考项目） */}
+    <script is:inline>
+      (function (c, l, a, r, i, t, y) {
+        c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', 'wwhkmu5o9p');
+    </script>
   </head>
   <body>
     <div class="backdrop" aria-hidden="true">
