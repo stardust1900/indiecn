@@ -1,0 +1,20 @@
+---
+interface Props {
+  adSlot?: string;
+}
+
+const { adSlot = '3217296369' } = Astro.props;
+---
+
+<div class="ad-unit">
+  <ins
+    class="adsbygoogle"
+    style="display:block"
+    data-ad-format="autorelaxed"
+    data-ad-client="ca-pub-3202703159392077"
+    data-ad-slot={adSlot}
+  ></ins>
+  <script is:inline>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</div>

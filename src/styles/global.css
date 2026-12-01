@@ -1083,6 +1083,14 @@ a.card__author:hover { color: hsl(var(--hue) 90% 76%); }
   border-color: rgba(109, 140, 255, 0.6);
 }
 
+/* ---------- 广告单元 ---------- */
+.ad-unit {
+  position: relative;
+  z-index: 1;
+  margin: 28px 0;
+  min-height: 90px;
+}
+
 /* ---------- 页脚 ---------- */
 .site-footer {
   position: relative;
@@ -1124,6 +1132,7 @@ a.card__author:hover { color: hsl(var(--hue) 90% 76%); }
   .grid { grid-template-columns: 1fr; }
   .toolbar { top: 0; border-radius: var(--radius-md); }
   .stat__value { font-size: 26px; }
+  .ad-unit { margin: 20px 0; }
 }
 
 /* ---------- 无障碍：减少动效 ---------- */

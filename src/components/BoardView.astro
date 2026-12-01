@@ -3,6 +3,7 @@ import Hero from './Hero.astro';
 import Toolbar from './Toolbar.astro';
 import ProjectGrid from './ProjectGrid.astro';
 import SiteFooter from './SiteFooter.astro';
+import AdUnit from './AdUnit.astro';
 import type { Board } from '../lib/types';
 
 interface Props {
@@ -13,6 +14,9 @@ const { board } = Astro.props;
 ---
 
 <Hero board={board} />
+<AdUnit />
 <Toolbar board={board} />
+<AdUnit />
 <ProjectGrid board={board} />
+<AdUnit />
 <SiteFooter board={board} />
