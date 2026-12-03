@@ -2,6 +2,229 @@
 
 本版面放的都是游戏，起始于2025年1月4号
 
+### 2026 年 12 月 2 号添加
+
+#### Jacky - [GitHub](https://github.com/wujieli0207)
+* :white_check_mark: [Sky Stack Climb](https://skystackclimb.com)：浏览器堆方块游戏，方块左右滑动时点一下（手机点屏幕、电脑点鼠标）就放下，对齐得越准塔身越不会变窄，看能堆多高；打开网页就能玩，免费、无需注册，一局不到一分钟，可以随时重开
+
+#### hehehai - [GitHub](https://github.com/hehehai)
+* :white_check_mark: [纸上谈兵 Paper Generals](https://papergenerals.com/zh)：在笔记本纸上下中国象棋和国际象棋，免注册：和电脑（四档难度）或用链接约朋友对弈，跟着配音课程从零学，每天一道题，能打印纸棋盘，还能自己画棋子；中英双语 - [源码（Apache-2.0）](https://github.com/hehehai/papergenerals)
+
+#### Daniel Gross
+* :white_check_mark: [DragonTraveler.gg](https://dragontraveler.gg/)：龙旅者粉丝维基与攻略站，把全部85位Luminaries按T0到T4排名，并提供阵容搭配、兑换码和约90篇新手攻略
+* :white_check_mark: [Queens Answer Today](https://queensanswertoday.org/)：每日解谜答案网站，提供LinkedIn Queens每日答案的分步图解、每步推理说明和历史谜题存档
+
+### 2026 年 11 月 28 号添加
+
+#### anoxia
+* :white_check_mark: [7 Deadly Sins Test](https://7deadlysinstest.link/)：英文性格测验小游戏，在七个日常情境中各选四个回答之一，看看自己的七宗罪得分，还可以发链接让朋友猜哪项最高；手机和电脑浏览器均可免费游玩，无需注册
+
+#### Minecraft Krillion 项目组
+* :white_check_mark: [Minecraft Krillion](https://minecraftkrillion.net/)：免费英文 Minecraft 知识问答网页游戏，每日七题，每题 25 秒，答对后越少人想到的答案挖得越接近基岩；无需注册，可用不限次模式练习 - [玩法与规则](https://minecraftkrillion.net/about)
+
+#### Winson - [GitHub](https://github.com/ystyleb)
+* :white_check_mark: [Streakdle](https://streakdle.com/)：限时英文文字游戏，每轮七道题，输入符合提示的词；相同题目里较少玩家使用的答案得分更高，免注册并能连续重玩
+
+### 2026 年 11 月 27 号添加
+
+#### oopswifi - [GitHub](https://github.com/oopswifi)
+* :white_check_mark: [糟了！我只是来恋综修网线的](https://oopswifi.github.io/?ref=1c7)：在浏览器里玩的第一人称恋综喜剧互动影游：周五 17:59 被裁的程序员去海边别墅修网线，被导演拉去当了男嘉宾。全程用写实照片演出（AI 生成），有限时选择、好感度、弹幕和嘉宾群聊。序章和第 1 集免费、无需注册，手机电脑打开就能玩，免费部分就有 7 个翻车结局；完整版一次买断，支持简体 / 繁體
+
+#### dreamcrafterMaker - [GitHub](https://github.com/dreamcrafterMaker)
+* :white_check_mark: [GTA6People](https://gta6people.com/)：GTA 6 角色资料站，整理主角与配角介绍、配音演员及剧情背景，提供角色分类与来源链接，英文界面，无需注册即可浏览
+
+#### jnmbys - [GitHub](https://github.com/jnmbys)
+* :white_check_mark: [jnmbys's shot](https://jnmbyscoin.com/shot/)：海盗港口里打的免费网页 FPS，两个人开房就能在灯塔庭院里拿同一把武器单挑，也能组队玩 2v2 搭档或 5v5 火药桶爆破；一个人可以直接打 AI，支持键鼠和 iPad 横屏触控，有简体中文和英文，打开网页就能玩
+
+### 2026 年 11 月 26 号添加
+
+#### Goka - [GitHub](https://github.com/dyljqq)
+* :white_check_mark: [团子吃画](https://gokajqqgame.com/games/tuanzi-chihua/)：像素画解谜小游戏，派团子从下往上吃掉一整幅画，每个团子只吃同色、只吃每列最下面的格子；30 关加每日一画，每关都用程序验证过能通关。中英日界面，手机电脑打开就能玩，免费、无需注册、没有广告，也有微信小游戏版
+
+### 2026 年 11 月 24 号添加
+
+#### Yoking Chan(广州) - [Github](https://github.com/ykykchan)
+* :white_check_mark: [Number Guessing Game](https://smart-game.fun/number-guessing-game)：免费每日 1 到 100 猜数字游戏，七次机会，根据偏高或偏低提示缩小范围，每天 00:00 UTC 换新题目，浏览器即可玩，无需注册
+
+#### Alex Reed - [GitHub](https://github.com/alexreed6868)
+* :white_check_mark: [Stage Tour Guide](https://stagetourguide.com/)：Stage Tour 乐队节奏游戏资料站，查询已确认歌单并观看官方视频预览，对照套装价格和各平台乐器控制器兼容信息；资料附来源与最近核对日期，免费浏览，无需注册
+* :white_check_mark: [Football Krillion](https://footballkrillion.org/)：英文足球知识竞猜游戏（免费），每局 7 道限时题，回答符合条件的球员名字，正确答案越冷门得分越高；提供足球、NFL 每日局和 Unlimited 无限练习，无需注册或下载
+* :white_check_mark: [GTA 6 Map](https://gta-6-map.org/)：GTA 6 免费交互地图，可搜索和筛选 Leonida 地点、添加个人标记与备注，探索进度保存在浏览器本地，支持多存档和导入导出，无需注册
+
+### 2026 年 11 月 23 号添加
+
+#### selfboot - [GitHub](https://github.com/selfboot)
+* :white_check_mark: [Simon Puzzle Games](https://puzzles-game.com/zh/games/)：在浏览器里玩 101 种逻辑谜题，读完中文规则就能动手连桥、画环或划分星系，进度自动保存在本机
+
+#### 微言 - [GitHub](https://github.com/lxshwyan)
+* :white_check_mark: [团团巡梦](https://wyanhub.itch.io/tuantuan-dreams)：在浏览器里玩的单人 3D 梦境冒险，走过六个梦境、60 个短关卡，收集光点、找回遗失物，点亮沉睡的花园，支持简体中文，进度保存在当前浏览器，也支持微信小程序
+
+#### anoxia
+* :white_check_mark: [Football Krillion](https://footballkrillion.net/)：每天七道男子世界杯问答，根据 1930 至 2022 年的赛事线索填入球员或代表队。同一题有多个正确答案，答对越少见的选手或球队，得分越高。每日挑战免费，手机和电脑浏览器均可直接游玩，支持简体中文，无需注册
+
+### 2026 年 11 月 21 号添加
+
+#### jnmbys - [GitHub](https://github.com/jnmbys)
+* :white_check_mark: [jnmbys's billions zombie](https://zombie.jnmbys-war-atlas.com/)：免费网页守城游戏，1–4 人可以一起建据点、修城墙、给炮塔补弹；尸潮恶母会标记受损的石墙，引导僵尸集中突破。支持中英文、触屏和存档续玩，无需注册
+
+#### 微言 - [GitHub](https://github.com/lxshwyan)
+* :white_check_mark: [闲钓小栈](https://fishing.wyanhub.com/)：在电脑浏览器里玩的单人 3D 钓鱼模拟。可以去池塘、河流、湖泊和近海选钓位，从配钓组、调漂、抛竿一路练到看漂、遛鱼和抄鱼。也可以单独练习辨认漂相和调漂。免费免登录，练习记录保存在当前浏览器
+
+#### zollero - [GitHub](https://github.com/zollero)
+* :white_check_mark: [熊熊时间工具](https://github.com/zollero/bear-time-challenge)：凭感觉估时的微信小程序，开始后不显示计时数字，觉得 10 秒到了就按结束，查看实际用时和误差，也可以和朋友比谁更接近目标
+
+### 2026 年 11 月 20 号添加
+
+#### 微言 - [GitHub](https://github.com/lxshwyan)
+* :white_check_mark: [晚灯书店](https://wyanhub.com/bookshop/)：三维网页寻物游戏。可以在书店等场景里找藏物，也可以自己藏一封信，把链接发给朋友来找
+* :white_check_mark: [算独方格](https://wyanhub.com/sudoku/)：网页版数独练习与解题工具。可以自己做题，也可以逐步查看解题推理、整理题本和打印题目
+* :white_check_mark: [微言松弛休闲](https://tools.wyanhub.com/relax)：浏览器益智与怀旧小游戏合集（免费），收录扫雷、推箱子、数独、2048 等经典玩法，也有旋镜引光、落叶归湾等原创短局。打开网页即可玩
+
+#### liuzhen264 - [GitHub](https://github.com/liuzhen264)
+* :white_check_mark: [GuessCrowd](https://guesscrowd.com/)：英文每日问答网页游戏。每天五道生活类问题，每题有 20 秒输入你认为最多人会给出的答案，越常见的答案得分越高。作答后可看答案排名，初期由预估答案生成，再随真实作答更新。每天当地时间零点换题，往期可以重玩。免费，手机和电脑浏览器打开就能玩，无需注册
+
+#### Ted151951 - [GitHub](https://github.com/Ted151951)
+* :white_check_mark: [pubgspot](https://pubgspot.com/zh/)：《绝地求生》九张互动地图，可查密室和载具点位。在艾伦格和米拉玛点选密室，就能对照游戏实景找到入口。手机浏览器可直接使用
+
+### 2026 年 11 月 19 号添加
+
+#### yjin94606-art - [GitHub](https://github.com/yjin94606-art)
+* :white_check_mark: [深矿 Deepmine](https://github.com/yjin94606-art/deepmine)：在自己电脑上玩的像素挖掘游戏。打开仓库 README，按系统下载并启动，选一个用 Codex 或 Claude Code 做过的项目：那天消耗的 token 会驱动钻头，画过的肖像、做过的网页就可能从岩层里蹦出来；沿矿道往上翻，还能找到以前的作品 - [中文试玩（免安装，虚构样例）](https://yjin94606-art.github.io/deepmine/?lang=zh-CN) · [18 秒中文实机演示](https://yjin94606-art.github.io/deepmine/watch/zh/)
+
+### 2026 年 11 月 18 号添加
+
+#### stimQQ - [Github](https://github.com/stimQQ)
+* :white_check_mark: [Famedle](https://sparkgame.store/famedle)：看线索猜名人的网页小游戏，要在倒计时结束前打出这位名人的名字。每人有 3 条线索，随时间依次解锁；猜错时按出生国家、去世年份、去世年龄和领域四项和答案比对，用绿、黄、灰色块提示差多远，并立刻多开一条线索。共 10 关、每关 5 人，越往后人越冷门、时间越短（每人 30 秒逐关减到 20 秒），每过一关得到一张称号卡（从「见多识广」到「名人堂」），可以保存或分享；题库 1,143 位古今中外人物，中英文界面可切换，设备语言是中文时先出中国名人。免费、免注册，手机和电脑浏览器打开就能玩
+
+#### Andrew Bamboo - [GitHub](https://github.com/dongan-beta)
+* :white_check_mark: [Best Daily Games](https://bestdaily.games/)：每日网页游戏导航，按文字、地理、问答等玩法找游戏，条目链接到创作者原版。只有几分钟时，可以先看[适合咖啡休息时间玩的小游戏](https://bestdaily.games/collections/coffee-break-games/)
+* :white_check_mark: [Puffer Party](https://pufferparty.org/)：浏览器多人派对游戏（免费）。开私人房间邀请朋友，轮流给出符合题目且没人用过的答案，赶在河豚爆开前传给下一位。不用下载
+
+### 2026 年 11 月 17 号添加
+
+#### Elunvi Games
+* :white_check_mark: [Elunvi Games](https://elunvi.fun/?lang=zh-Hans&src=gh-cnindie)：免费网页游戏平台，收录 69 款独立游戏与 AI 辅助创作作品，打开浏览器即可玩，每款列明操作方式、支持设备和游戏语言，可按玩法分类筛选
+
+### 2026 年 11 月 15 号添加
+#### 白日梦想家 Hi Daydream
+* :white_check_mark: [白日梦想家 Story](https://hidaydream.com/)：中文互动小说，选一本故事读开场，再用自己的话写下角色的行动或对白，由 AI 续写剧情，浏览器免注册可免费试玩两回合 - [直接试玩](https://hidaydream.com/demo) · [玩法介绍](https://hidaydream.com/story/about)
+
+### 2026 年 11 月 14 号添加
+#### liuzhen264 - [GitHub](https://github.com/liuzhen264)
+* :white_check_mark: [ROB RUN Wiki](https://www.robrun-game.com/)：面向《ROB RUN》玩家的免费攻略站，可以查新手入门步骤、遇到好友不在同一服务器时如何组队，以及服务器重置可能影响哪些进度。主要攻略有简体中文、繁体中文和英文版本
+
+### 2026 年 11 月 13 号添加
+#### omogglegame.com 团队
+* :white_check_mark: [Omoggle Game](https://omogglegame.com/)：浏览器 1v1 "mog battle" 镜头对战游戏，先做一次端侧 PSL 面部评分（对称、协调、下颌、皮肤、眼角倾斜，模型在浏览器本地运行、画面不上传），再随机匹配陌生人进行 15 秒开镜头对决，观众投票定胜负并计入 ELO 天梯；基础对战、私人房间和天梯免费且无需注册，可选 VIP（$4.99/月或 $12.99 买断）提供优先队列和性别/地区筛选；实时视频匹配仅限 18 岁以上
+
+#### 芽朵软件 - [Github](https://github.com/tiyinet)
+* :white_check_mark: [萌宠出征](https://www.mcleyuan.com/cz/index.html)：Windows 桌面宠物割草游戏，养 16 种猫狗鸟龟躲虫群打 40 关，通关 5 关宠物住进桌面，全程离线免费无广告
+
+### 2026 年 11 月 12 号添加
+#### bei666qi-pan - [GitHub](https://github.com/bei666qi-pan)
+* :white_check_mark: [404世界](https://versecraft.cn/)：AI 互动小说网站，可进入喜欢的小说参与剧情、改变结局；用一句话一键成书，创作自己的小说，包括二创同人；还可将喜欢的角色拉进同一个聊天群，让他们互相聊天，体验好感度等互动机制
+
+### 2026 年 11 月 11 号添加
+#### Vibes College - [Github](https://github.com/Vibes-college)
+* :white_check_mark: [Vibes College](https://vibes.college/)：雅思备考闯关游戏，手机浏览器打开就玩，不用下载；在一张地图上一关一关打听力、阅读、词汇、语法，卡住了看锦囊、问 AI 英语助教；第一章免费，注册就能玩 - [雅思攻略](https://vibes.college/guides/)
+
+### 2026 年 11 月 8 号添加
+#### PlanJ（Weiqi Jiang）
+* :white_check_mark: [Azeroth Survivors 构筑计算器](https://azerothsurvivors.app/build-calculator/)：面向 Azeroth Survivors 玩家的非官方构筑规划工具，搭配天赋、技能和装备，生成可继续编辑的分享链接或导出 PNG；核心规划功能免费，无需注册
+
+### 2026 年 11 月 6 号添加
+#### Linky-AIinlink - [Github](https://github.com/Linky-AIinlink)
+* :white_check_mark: [Parallel Parking Simulator](https://parallelparkingsimulator.com/)：侧方停车模拟器（免费），打开网页即可练习打方向、倒车入位和回正，附分步停车指南
+
+### 2026 年 11 月 3 号添加
+#### 词不一样就跑步 - [Github](https://github.com/bukun678)
+* :white_check_mark: [词不一样就跑步](https://glm5.pro/)：支持两人远程参与的中文联想网页小游戏，各用一部手机，根据两个起始词独立输入相关词，双方提交后一起揭晓，不同自动进入下一轮，相同生成共同结果与足迹海报；三类共60组起始词，可选321倒数，也可共用一部手机，免费、无需下载或注册
+
+#### Leo Lin - [Github](https://github.com/flukier1016)
+* :white_check_mark: [人间走一遭](https://cn.zouyizao.com/?from=cid)：中文人生模拟网页游戏，投胎三选一，一年一回合过完一生，出生年份 1950 到 2049 可选；含 4992 个随机事件、200 种职业、75 座城市，水墨画风，免费、免注册，手机电脑都能玩
+
+### 2026 年 11 月 2 号添加
+#### Linky-AIinlink - [Github](https://github.com/Linky-AIinlink)
+* :white_check_mark: [Poker Practice Simulator](https://pokerpracticesimulator.com/)：免费的在线德州扑克练习工具，与电脑对手对局，实时查看胜率、补牌与底池赔率，支持中英文，无需注册 - [更多介绍](https://pokerpracticesimulator.com/zh/about)
+
+### 2026 年 10 月 25 号添加
+#### liujd0326 - [Github](https://github.com/liujd0326)
+* :white_check_mark: [Choicer Voicer](https://choicervoicer.com/?utm_source=chineseindie.com&utm_medium=referral&utm_campaign=directory)：The Choicer Voicer 的第三方社区配音包资源站，提供 Voice Pack、Dub Pack 等素材检索、预览与原始来源链接，附浏览器本地 ZIP 校验和配音包制作工具
+
+### 2026 年 10 月 24 号添加
+#### liujd0326 - [Github](https://github.com/liujd0326)
+* :white_check_mark: [First Person Boxing](https://firstpersonboxing.net/)：免费 3D 第一人称拳击网页游戏，从自己的拳套后出拳，可滑步反击，含训练、快速对战和五人生涯，无需下载或注册
+
+### 2026 年 10 月 23 号添加
+#### liujd0326 - [Github](https://github.com/liujd0326)
+* :white_check_mark: [Crazy Cattle 3D](https://crazycattle3d.com/?utm_source=chineseindie.com&utm_medium=referral&utm_campaign=directory)：非官方粉丝站，在浏览器里免费玩这款物理碰碰羊大逃杀，不用注册、不用下载；用坡度和时机把别的羊撞出地图，尽量活到最后。页面上有新版 Sheep Bonk Arena 和经典版，地图包括爱尔兰、冰岛和新西兰，另有 Windows、macOS、Linux 下载和操作说明。不是原作的官方网站，和原作者没有关系
+
+#### 多奇·灵感实验室
+* :clock8: [准时下班模拟器](https://portal-test.qidianlingzhi.com/phone/h5/index.html?s=v1.IBoZeJLKTBUw1Syj4p_JnZbDpzegix6WvSUU8VyPDvM_mmqk&c=CgVBUUKp6j)：办公室躲避小游戏：先拿工牌，按住移动、松手停下，避开老板和同事走到门口。（H5测试版）
+* :clock8: [躲避二手烟](https://portal-test.qidianlingzhi.com/phone/h5/index.html?s=v1.fTOgmcoH6ajZp8kanP_KsCyJRQERNKX7dmz00tUKPHOBOcP9&c=smHx8ASuGU)：画线躲避小游戏：在便利店、公交站等日常场景里画出路线，避开吸烟的人和烟圈。（H5测试版）
+* :clock8: [喷气飞车](https://portal-test.qidianlingzhi.com/phone/h5/index.html?s=v1.M_x6mP251gHpMC4BSxwl_5mXjR1pAMvhCI_rNDSBWkng7LZH&c=jcZFf2wNe3)：喷气与翻转赛车小游戏：左半边按住喷射，右半边点击翻转到天花板，挑战当天同一条赛道的距离成绩。（H5测试版）
+
+
+#### Zen Nin - [Github](https://github.com/zenanythin)
+* :white_check_mark: [AION 2 Pets](https://aion2pets.app/)：AION 2 宠物收集规划工具，免费免登录，查阅宠物与已记录地图点位，分别估算重复灵魂的 Insight 成本和收集 EXP；手动清单保存在浏览器，支持 JSON 备份与校验合并，地图覆盖不完整，非官方项目
+
+### 2026 年 10 月 22 号添加
+
+#### Worldku 团队
+* :white_check_mark: [Locoku](https://www.locoku.com/zh-CN?ref=cid)：看照片猜地点的网页游戏，看几张真实照片从四个选项里猜是哪里，或在真实街景里找线索、在地图上标出位置，和你的 AI 一起玩；不用下载，登录后开始
+* :white_check_mark: [Fishingku](https://www.fishingku.com/zh-CN?ref=cid)：治愈系网页钓鱼游戏，和你的 AI 同坐一艘小船抛竿、等鱼、聊天，16 处水域、80 种鱼；不用下载，登录后在浏览器里玩
+* :white_check_mark: [Gridku](https://www.gridku.com/zh-CN?ref=cid)：和你的 AI 下国际象棋、中国象棋、五子棋和西洋双陆棋，切磋时对面每一步由你的 AI 来走，挑战时你的 AI 陪你打青铜到钻石对手；不用下载，登录后用浏览器玩
+* :white_check_mark: [AI2P](https://www.ai2papp.com/?ref=cid)：和你的 AI 结伴游玩的 AI 互动小说，挑一个故事，用自己的话提问、行动，一起走向你们的结局；中文，登录后在浏览器里玩
+
+### 2026 年 10 月 21 号添加
+
+#### sam ice(深圳) - [Github](https://github.com/sam-ice-star/ride-a-pet)
+* :white_check_mark: [Ride a Pet Wiki](https://ride-a-pet-rblx.wiki/)：Ride a Pet 非官方资料站，整理宠物、蛋、转生、突变、装备和食物，方便玩家随时查询
+
+### 2026 年 10 月 17 号添加
+
+#### zard0433-source - [Github](https://github.com/zard0433-source)
+* :white_check_mark: [球场经理](https://courtsidegame.xyz/)：篮球球员抽卡收集与阵容养成的模拟游戏 — 网页版，非盈利个人项目（免费）
+
+### 2026 年 10 月 16 号添加
+
+#### BogerHou - [Github](https://github.com/BogerHou)
+* :white_check_mark: [AI Browser Games](https://aibrowsergames.net/)：浏览器游戏发现目录，整理 100 款第三方游戏，支持按操作方式、节奏和人数筛选，其中 4 款附有创作者来源支持的 AI 辅助制作标注 - [更多介绍](https://aibrowsergames.net/about/)
+
+### 2026 年 10 月 15 号添加
+
+#### Qizhen Ruan - [Github](https://github.com/ruanqizhen)
+* :white_check_mark: [怀旧游戏合集](https://games.qizhen.xyz)：7 款网页小游戏合集，含 Galaga 风格太空射击，浏览器即开即玩
+
+#### Masker99(深圳) - [Github](https://github.com/Masker99)
+* :white_check_mark: [Abuja Life Game](https://abujalifegame.com/)：Abuja Life 非官方攻略与工具站（免费），提供新手指南、游戏地点查询、出租车费用估算和预算计算器，并区分 Abuja Life 与 Lagos Life 里同名城市的两个版本，另附官方游戏入口，无需注册
+
+### 2026 年 10 月 14 号添加
+
+#### kuxiaowo - [Github](https://github.com/kuxiaowo)
+* :clock8: [KSA 简体中文汉化预览](https://github.com/kuxiaowo/KSA-CHINESE/releases/tag/v0.1.2)：Kitten Space Agency 的部分简体中文汉化 Mod，提供中文字体、译文和便携启动器，不替换原游戏文件；仅适配游戏 2026.10.13.5602，需 .NET 10 x64 Runtime，未覆盖文本回退英文 - [源码与安装说明](https://github.com/kuxiaowo/KSA-CHINESE)
+* :white_check_mark: [AC → Forza 遥测桥](https://github.com/kuxiaowo/AC-Forza-Telemetry-Bridge/releases/tag/v1.1.0)：Windows 赛车仪表盘适配工具，读取 Assetto Corsa 1 遥测并转换为 Forza Horizon Dash UDP 格式，让兼容仪表盘显示速度、转速、挡位等数据；提供可直接运行的发布包，需配合原游戏及兼容接收端使用 - [源码与使用说明](https://github.com/kuxiaowo/AC-Forza-Telemetry-Bridge)
+
+### 2026 年 10 月 10 号添加
+
+#### MarchBeta2087 - [Github](https://github.com/MarchBeta2087)
+* :white_check_mark: [失控 AI 增量](https://github.com/MarchBeta2087/uncontrolled-ai-incremental)：以"失控 AI 吞掉整个宇宙"为主题的增量游戏，从 UTC 2028-01-01 起步投入研发、加速扩张直至耗尽可观测宇宙的资源，再撕开因果闭环裂缝把时间线回卷到起点，带着时间晶体进入下一周目，周目越来越快 - [源码](https://github.com/MarchBeta2087/uncontrolled-ai-incremental)
+
+### 2026 年 10 月 7 号添加
+
+#### fisher-byte - [Github](https://github.com/fisher-byte)
+* :white_check_mark: [17-0 Football](https://17-0football.com/)：英文浏览器橄榄球选秀小游戏，组建 9 槽阵容模拟 17 周赛季、冲击 17-0 全胜，每日挑战共用 seed 冲排行榜，无需注册 - [GitHub 仓库](https://github.com/fisher-byte/17-0)
+
+### 2026 年 10 月 6 号添加
+
+#### Bill Chan(香港) - [Github](https://github.com/billpwchan)
+* :white_check_mark: [霓虹天頂 Neon Zenith](https://zenith.billpwchan.art)：浏览器里的 3D 赛博九龙，从庙街夜市开车出发，可以一路飞上 1418 米高的塔顶，9373 栋楼都能降落；地面的九巴和的士靠左行驶、遇红灯会停，另有 4 个计时赛和 31 块隐藏碎片，无需下载和注册 - [GitHub 仓库](https://github.com/billpwchan/neon-zenith)
+
+### 2026 年 9 月 22 号添加
+
+#### sam ice(深圳) - [Github](https://github.com/sam-ice-star/steal-an-egg)
+* :white_check_mark: [Steal an Egg Wiki](https://stealanegg.gamehubs.wiki/)：Steal an Egg 非官方资料与攻略站，整理蛋、宠物、变异、速度、地形和通关进度，方便玩家随时查询
+
 ### 2026 年 9 月 20 号添加
 
 #### wizcy - [Github](https://github.com/wizcy)
@@ -55,7 +278,7 @@
 * :white_check_mark: [Mimic Party Online](https://mimicparty.org)：听一段短声音，用自己的声音模仿它，再获得相似度评分；内置 10 个 Sound World，支持 Daily Challenge 和 Survival 等模式，录音和评分均在本地完成、声音不上传 — 浏览器即开即玩的免费声音模仿游戏
 
 #### firegomove(广东) - [Github](https://github.com/firegomove)
-* :white_check_mark: [PixelArtGame](https://pixelartgame.online/)：一款结合了像素艺术与轻松玩法的网页游戏。无需下载安装，打开即可游玩。游戏以复古像素画风为核心，配合轻快的背景音乐，营造出沉浸式的游戏体验。无论是怀旧玩家还是休闲爱好者，都能快速找到属于自己的乐趣
+* :white_check_mark: [PixelArtGame](https://pixelartgame.online/)：结合了像素艺术与轻松玩法的网页游戏。无需下载安装，打开即可游玩。游戏以复古像素画风为核心，配合轻快的背景音乐，营造出沉浸式的游戏体验。无论是怀旧玩家还是休闲爱好者，都能快速找到属于自己的乐趣
 
 #### hbwang76 - [Github](https://github.com/hbwang76)
 * :white_check_mark: [Blood of Dawnwalker Tools](https://bloodofdawnwalker.win)：The Blood of Dawnwalker 粉丝工具站，含 Vampire/Human 构建计算器、7 结局追踪器和 47 奖杯清单，浏览器直接使用，无需注册账号

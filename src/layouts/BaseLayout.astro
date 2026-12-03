@@ -127,6 +127,22 @@ const { title, description, active, boards } = Astro.props;
         };
         requestAnimationFrame(tick);
       });
+
+      // 广告未填充时隐藏容器，避免留白
+      const unfilledStatuses = new Set(['unfilled', 'empty', 'disabled', 'error']);
+      document.querySelectorAll<HTMLElement>('.ad-unit').forEach((unit) => {
+        const ins = unit.querySelector<HTMLElement>('ins.adsbygoogle');
+        if (!ins) return;
+        const syncVisibility = () => {
+          const status = ins.getAttribute('data-ad-status');
+          unit.classList.toggle('is-empty', status !== null && unfilledStatuses.has(status));
+        };
+        syncVisibility();
+        new MutationObserver(syncVisibility).observe(ins, {
+          attributes: true,
+          attributeFilter: ['data-ad-status'],
+        });
+      });
     </script>
   </body>
 </html>
